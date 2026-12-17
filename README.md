@@ -33,12 +33,5 @@ Interested in:
 - [meowva](https://meowva.vercel.app/) — An interactive web project.
 - More projects coming soon.
 
-### GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=novachka&show_icons=true&theme=transparent&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=novachka&layout=compact&theme=transparent&hide_border=true)
-
----
 
 *Curiosity builds things. Curiosity breaks things. Both are useful.*
