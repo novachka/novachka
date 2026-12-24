@@ -2,9 +2,6 @@
 
 I build things for the web, explore how systems work, and occasionally break things to understand them better.
 
-Currently interested in:
-- **Cybersecurity** — Penetration Testing, Digital Forensics, Red Teaming.
-- **Development** — Experimenting with projects, automation, and new technologies.
 
 ### Tech Stack
 
