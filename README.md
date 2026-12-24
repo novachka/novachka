@@ -1,7 +1,5 @@
 # Hey, I'm Nova.
 
-**Web Developer · Cybersecurity Enthusiast**
-
 I build things for the web, explore how systems work, and occasionally break things to understand them better.
 
 Currently interested in:
@@ -16,7 +14,6 @@ Currently interested in:
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
 
 ### Cybersecurity
 
