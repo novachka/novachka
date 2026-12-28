@@ -1,6 +1,6 @@
-# Hey, I'm Nova.
+# Hey, I'm Nova
 
-I build things for the web, explore how systems work, and occasionally break things to understand them better.
+I build random things, explore how systems work, and occasionally break things to understand them better
 
 
 ### Tech Stack
