@@ -23,10 +23,8 @@ Interested in:
 
 ### Projects
 
-**[Convertly](https://github.com/novachka/Convertly)**  
+**[Convertly](https://novachka.github.io/Convertly/)**  
 A browser-based file converter focused on simplicity, privacy, and local processing.
-
-[Live Demo](https://novachka.github.io/Convertly/)
 
 **[meowva](https://meowva.vercel.app/)**  
 An interactive web project.
