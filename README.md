@@ -1,7 +1,6 @@
 # Hey, I'm Nova
 
-I build random things, explore how systems work, and occasionally break things to understand them better
-
+I build random things, explore how systems work, and occasionally break things to understand them better.
 
 ### Tech Stack
 
@@ -24,8 +23,16 @@ Interested in:
 
 ### Projects
 
-- [meowva](https://meowva.vercel.app/) — An interactive web project.
-- More projects coming soon.
+**[Convertly](https://github.com/novachka/Convertly)**  
+A browser-based file converter focused on simplicity, privacy, and local processing.
 
+[Live Demo](https://novachka.github.io/Convertly/)
+
+**[meowva](https://meowva.vercel.app/)**  
+An interactive web project.
+
+More projects coming soon.
+
+---
 
 *Curiosity builds things. Curiosity breaks things. Both are useful.*
